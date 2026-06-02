@@ -38,6 +38,7 @@ cd backend
 npm install
 # Crie .env com DATABASE_URL apontando para seu banco PostgreSQL
 # Exemplo: DATABASE_URL="postgresql://usuario:senha@localhost:5432/cinema"
+npx prisma generate
 npx prisma migrate dev
 npm run start:dev
 ```
